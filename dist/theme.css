@@ -1,14 +1,4 @@
 :root {
-  color-scheme: light;
-  --background: #fff;
-  --ink: #282828;
-  --muted: #666;
-  --line: #e6e6e6;
-  --hover: #737373;
-  --accent: #2349dd;
-}
-
-:root[data-theme="dark"] {
   color-scheme: dark;
   --background: #18191b;
   --ink: #e8e6e3;
@@ -16,6 +6,16 @@
   --line: #393b3e;
   --hover: #fff;
   --accent: #a5b5ff;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --background: #fff;
+  --ink: #282828;
+  --muted: #666;
+  --line: #e6e6e6;
+  --hover: #737373;
+  --accent: #2349dd;
 }
 
 .theme-toggle,
@@ -44,9 +44,9 @@
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.theme-toggle .theme-sun,
-:root[data-theme="dark"] .theme-toggle .theme-moon { display: none; }
-:root[data-theme="dark"] .theme-toggle .theme-sun { display: block; }
+.theme-toggle .theme-moon,
+:root[data-theme="light"] .theme-toggle .theme-sun { display: none; }
+:root[data-theme="light"] .theme-toggle .theme-moon { display: block; }
 .theme-toggle:hover,
 .resume-nav .theme-toggle:hover { color: var(--ink); background: var(--line); }
 .theme-toggle:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
@@ -58,7 +58,7 @@
 }
 
 @media print {
-  :root, :root[data-theme="dark"] {
+  :root, :root[data-theme="dark"], :root[data-theme="light"] {
     color-scheme: light;
     --background: #fff;
     --ink: #282828;

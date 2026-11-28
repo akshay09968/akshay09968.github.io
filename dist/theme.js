@@ -4,9 +4,9 @@
 
   function readPreference() {
     try {
-      return localStorage.getItem(storageKey) === 'dark' ? 'dark' : 'light';
+      return localStorage.getItem(storageKey) === 'light' ? 'light' : 'dark';
     } catch {
-      return root.dataset.theme || 'light';
+      return root.dataset.theme || 'dark';
     }
   }
 
@@ -23,7 +23,7 @@
     }
   }
 
-  // Restore the explicit choice before the stylesheets load. New visitors get white.
+  // Restore the explicit choice before the stylesheets load. New visitors get dark mode.
   applyTheme(readPreference());
 
   document.addEventListener('DOMContentLoaded', () => {

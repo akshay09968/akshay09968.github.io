@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#18191b">
   <meta name="description" content="Cloud infrastructure and AI tools by Akshay Deshpande. Explore projects, career achievements, background, and interests.">
   <meta property="og:title" content="Akshay Deshpande — Engineer & Builder">
   <meta property="og:description" content="Cloud infrastructure and AI tools by Akshay Deshpande. Explore projects, career achievements, background, and interests.">
@@ -12,39 +12,48 @@
   <link rel="canonical" href="https://akshay09968.github.io/">
   <title>Akshay Deshpande — Engineer & Builder</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23282828'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Arial,sans-serif' font-size='34' fill='white'%3Ead%3C/text%3E%3C/svg%3E">
-  <script src="theme.js?v=2"></script>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="theme.css?v=2">
-  <script src="script.js" defer></script>
+  <script src="/routes.js"></script>
+  <script src="/theme.js?v=3"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/theme.css?v=3">
+  <link rel="stylesheet" href="/particles.css">
+  <script src="/script.js" defer></script>
+  <script src="/particles.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Akshay Deshpande, home">AD</a>
+    <a class="brand" href="/" aria-label="Akshay Deshpande, home">AD</a>
     <nav class="header-nav" aria-label="Main navigation">
-      <a href="./" aria-current="page">Home</a>
-      <a href="work.html">Work</a>
-      <a href="experience.html">Experience</a>
-      <a href="about.html">About</a>
-      <a href="hobbies.html">Hobbies</a>
-      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
+      <a href="/" aria-current="page">Home</a>
+      <a href="/work">Work</a>
+      <a href="/experience">Experience</a>
+      <a href="/about">About</a>
+      <a href="/hobbies">Hobbies</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to light mode" hidden><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 13A8.5 8.5 0 0 1 11 3.5 8.5 8.5 0 1 0 20.5 13Z"/></svg><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button>
     </nav>
   </header>
-  <main class="reading-column home-main" id="main">
+  <main class="home-main" id="main">
+    <div class="reading-column">
     <section class="profile" aria-labelledby="profile-title">
-      <img src="assets/akshay-profile.png" alt="Akshay Deshpande smiling" width="918" height="1280" fetchpriority="high">
+      <img src="/assets/akshay-profile.png" alt="Akshay Deshpande smiling" width="918" height="1280" fetchpriority="high">
       <h1 id="profile-title">Akshay Deshpande</h1>
       <p class="profile-role">DevOps engineer &amp; product builder · Goa, India</p>
     </section>
     <div class="home-intro">
       <p>I build reliable infrastructure and AI tools that help teams take ideas into production.</p>
-      <p>Explore my <a href="work.html">projects</a>, visit <a href="https://www.lemma.it.com/" target="_blank" rel="noopener noreferrer">Lemma<span class="sr-only"> (opens in a new tab)</span></a>, or read about my <a href="experience.html">experience and recognition</a>.</p>
+      <p>Explore my <a href="/work">projects</a>, visit <a href="https://www.lemma.it.com/" target="_blank" rel="noopener noreferrer">Lemma<span class="sr-only"> (opens in a new tab)</span></a>, or read about my <a href="/experience">experience and recognition</a>.</p>
+    </div>
+    </div>
+    <div class="particle-pair" aria-hidden="true">
+      <div class="particle-scene particle-scene-left"><canvas data-particle-network data-model="infrastructure" data-direction="1"></canvas></div>
+      <div class="particle-scene particle-scene-right"><canvas data-particle-network data-model="neural" data-direction="-1"></canvas></div>
     </div>
   </main>
   <footer class="site-footer">
     <div class="footer-contact"><a class="email-link" href="mailto:akshaydesh360@gmail.com">akshaydesh360@gmail.com</a><button class="copy-button" type="button" data-copy-email aria-label="Copy email address"><span>Copy email</span></button></div>
     <p class="copy-status" role="status" aria-live="polite"></p>
-    <div class="footer-bottom"><p>© <span data-year>2026</span> Akshay Deshpande</p><nav aria-label="Social and resume links"><a href="https://github.com/akshay09968" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.linkedin.com/in/akshay-deshpande-3694391a0/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a><a href="resume.html">Resume</a></nav></div>
+    <div class="footer-bottom"><p>© <span data-year>2026</span> Akshay Deshpande</p><nav aria-label="Social and resume links"><a href="https://github.com/akshay09968" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.linkedin.com/in/akshay-deshpande-3694391a0/" target="_blank" rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a><a href="/resume">Resume</a></nav></div>
   </footer>
 </body>
 </html>
