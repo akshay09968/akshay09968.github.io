@@ -1,9 +1,16 @@
 (() => {
   const routes = new Set(['work', 'experience', 'about', 'hobbies', 'resume']);
   const { pathname, search, hash } = window.location;
+  // GitHub Pages can serve work.html for /work before checking work/index.html.
+  // Legacy stubs must load the real directory URL before normalizing the address bar.
+  const redirect = document.currentScript?.dataset.routeRedirect;
+  if (redirect) {
+    window.location.replace(`${redirect}${search}${hash}`);
+    return;
+  }
   const legacy = pathname.match(/^\/([^/]+)\.html$/);
   if (legacy && routes.has(legacy[1])) {
-    window.location.replace(`/${legacy[1]}${search}${hash}`);
+    window.location.replace(`/${legacy[1]}/${search}${hash}`);
     return;
   }
 

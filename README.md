@@ -43,7 +43,7 @@ git push origin main
 
 The GitHub Actions workflow publishes only `dist`; repository configuration and local preview scripts are excluded from the website artifact. Canonical and Open Graph URLs use the GitHub Pages address. Deployment progress is visible in the repository's Actions tab.
 
-Each clean route has a real directory index so direct visits and refreshes work on static hosting. Root-relative asset and navigation links work at both `/work` and `/work/`. GitHub Pages may redirect directories to a trailing slash; `routes.js` normalizes the address bar to `/work`. The old `.html` files are redirect stubs for existing bookmarks, with a meta-refresh fallback when JavaScript is disabled. Without JavaScript, directory URLs can retain their trailing slash.
+Each clean route has a real directory index so direct visits and refreshes work on static hosting. Root-relative asset and navigation links work at both `/work` and `/work/`. GitHub Pages can serve `work.html` for `/work`, so the legacy stubs redirect explicitly to `/work/`, preserving query strings and fragments. The directory page then uses `routes.js` to normalize the address bar to `/work`. The stubs also provide a meta-refresh fallback when JavaScript is disabled; without JavaScript, directory URLs retain their trailing slash.
 
 ## Content notes
 

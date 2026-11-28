@@ -39,6 +39,7 @@ for (const route of routes) {
   assert(page.includes(`<link rel="canonical" href="${origin}/${route}">`), `Missing clean canonical: ${route}`);
   assert(page.includes('<script src="/routes.js"></script>'), `Missing URL normalization: ${route}`);
   const legacy = await readFile(path.join(root, `${route}.html`), 'utf8');
-  assert(legacy.includes(`content="0;url=/${route}"`), `Missing legacy redirect: ${route}`);
+  assert(legacy.includes(`content="0;url=/${route}/"`), `Missing directory redirect: ${route}`);
+  assert(legacy.includes(`data-route-redirect="/${route}/"`), `Missing query-preserving redirect: ${route}`);
 }
 console.log(`Validated JavaScript, ${pages} HTML pages, local links/assets, and ${routes.length} clean routes with legacy redirects.`);
